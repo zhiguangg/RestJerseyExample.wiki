@@ -13,7 +13,7 @@ _**IN PROGRESS**_: download text, image, pdf, excel from JAX-RS
              upload in Jersey
              working with XML
              working with JASON
-             maybe working with REACT.js or Angular
+             maybe working JASON with REACT.js or Angular
 
 ## Requirements:
   * Java 8
