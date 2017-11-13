@@ -9,7 +9,7 @@ Welcome to the RestJerseyExample wiki!
   It covers the following topic: 
     @Path, @PathParam, multiple parameters, @QueryParam, @MatrixParam, @FormParam, @HeaderParam, @Context  
 
-IN PROGRESS: download text, image, pdf, excel from JAX-RS
+_**IN PROGRESS**_: download text, image, pdf, excel from JAX-RS
              upload in Jersey
              working with XML
              working with JASON
